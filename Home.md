@@ -18,13 +18,13 @@ editor - Link to LuckPerms web editor demo
 
 edonate - Donate links for essx
 
-ehome - Provides link to the [home limit wiki](https://github.com/JasonHorkles/Silverstone/wiki/How-to-set-EssentialsX-home-limits)
+ehome - Provides link to the [home limit wiki](https://github.com/JasonHorkles/MOSS/wiki/How-to-set-EssentialsX-home-limits)
 
 epapi - Provides link to chatinjector
 
 etlrgb - Explain how to use RGB in locale files
 
-etrade - Provides link to the [trade sign wiki](https://github.com/JasonHorkles/Silverstone/wiki/How-to-create-EssentialsX-trade-signs)
+etrade - Provides link to the [trade sign wiki](https://github.com/JasonHorkles/MOSS/wiki/How-to-create-EssentialsX-trade-signs)
 
 eupdate - Explains how to update essx
 
