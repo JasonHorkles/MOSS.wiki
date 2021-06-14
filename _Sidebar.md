@@ -1,5 +1,5 @@
 ## M.O.S.S.
-[**Jason's Utags**](https://github.com/JasonHorkles/MOSS/wiki/Home)
+[**Jason's Utags**](https://github.com/JasonHorkles/MOSS/wiki)
 
 
 ## EssentialsX
