@@ -42,4 +42,6 @@ nojoin - If join messages aren't working
 
 optimize - Optimize server link
 
+startup - Generate Aikar's startup flags
+
 uuid - Provides link explaining why there's UUID spam in console from essx
