@@ -12,7 +12,11 @@ sethome-multiple:
   vip: 25
   coolpeople: 500
 ```
-In this example, the default group should have the permission `essentials.sethome.multiple.default` (and `essentials.sethome.multiple`) for everyone to have a limit of 10 homes by default. The group (or players) with a limit of 25 should have the permission `essentials.sethome.multiple.vip` (and `essentials.sethome.multiple`) to have that limit of 25 homes. Finally, the group (or players) with a limit of 500 should have the permission `essentials.sethome.multiple.coolpeople` (and `essentials.sethome.multiple`) to have that limit of 500 homes.
+In this example, the default group should have the permission `essentials.sethome.multiple.default` (and `essentials.sethome.multiple`) for everyone to have a limit of 10 homes by default.
+
+The group (or players) with a limit of 25 should have the permission `essentials.sethome.multiple.vip` (and `essentials.sethome.multiple`) to have that limit of 25 homes.
+
+Finally, the group (or players) with a limit of 500 should have the permission `essentials.sethome.multiple.coolpeople` (and `essentials.sethome.multiple`) to have that limit of 500 homes.
 
 ***
 
