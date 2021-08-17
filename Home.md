@@ -34,6 +34,8 @@ intellij - Download link to the superior IDE
 
 json - Validate JSON
 
+jtags - This
+
 lpb - Provides link to the LuckPerms Bungee wiki explaining that you also need the backend plugins
 
 migrate - LuckPerms migration wiki
