@@ -22,6 +22,8 @@ ehome - Provides link to the [home limit wiki](https://github.com/JasonHorkles/M
 
 epapi - Provides link to chatinjector
 
+essdiscord - EssX Discord video tutorial
+
 etlrgb - Explain how to use RGB in locale files
 
 etrade - Provides link to the [trade sign wiki](https://github.com/JasonHorkles/MOSS/wiki/How-to-create-EssentialsX-trade-signs)
@@ -45,5 +47,7 @@ nojoin - If join messages aren't working
 optimize - Optimize server link
 
 startup - Generate Aikar's startup flags
+
+verbose - Video about verbose
 
 uuid - Provides link explaining why there's UUID spam in console from essx
