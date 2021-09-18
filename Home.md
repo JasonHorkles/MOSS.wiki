@@ -40,6 +40,8 @@ jtags - This
 
 lpb - Provides link to the LuckPerms Bungee wiki explaining that you also need the backend plugins
 
+lptut - Advanced LuckPerms tutorial
+
 migrate - LuckPerms migration wiki
 
 nojoin - If join messages aren't working
