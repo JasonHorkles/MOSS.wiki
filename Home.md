@@ -46,6 +46,8 @@ migrate - LuckPerms migration wiki
 
 nojoin - If join messages aren't working
 
+offlinemode - Gives link to [here](https://wiki.citizensnpcs.co/Cracks)
+
 optimize - Optimize server link
 
 startup - Generate Aikar's startup flags
