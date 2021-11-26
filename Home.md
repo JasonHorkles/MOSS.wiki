@@ -24,6 +24,8 @@ epapi - Provides link to chatinjector
 
 essdiscord - EssX Discord video tutorial
 
+estable - Stable Essx download link
+
 etlrgb - Explain how to use RGB in locale files
 
 etrade - Provides link to the [trade sign wiki](https://github.com/JasonHorkles/MOSS/wiki/How-to-create-EssentialsX-trade-signs)
