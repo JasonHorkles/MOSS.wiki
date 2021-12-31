@@ -54,6 +54,8 @@ optimize - Optimize server link
 
 startup - Generate Aikar's startup flags
 
+uuid - Provides link explaining why there's UUID spam in console from essx
+
 verbose - Video about verbose
 
-uuid - Provides link explaining why there's UUID spam in console from essx
+wildcard - Why they shouldn't be used
