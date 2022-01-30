@@ -6,6 +6,8 @@ ab - Tells people to get rid of the AntiBuild module
 
 ac - Explains why the LuckPerms tab/autocomplete isn't showing some permissions
 
+binary - Link on how to troubleshoot plugins with binary searching
+
 breakdown - Provides link to essx breakdown page for more detail
 
 comment - Provides link to explain what a comment is in YAML
