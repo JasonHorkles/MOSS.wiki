@@ -30,6 +30,8 @@ estable - Stable Essx download link
 
 etlrgb - Explain how to use RGB in locale files
 
+etltut - Customizing messages tutorial
+
 etrade - Provides link to the [trade sign wiki](https://github.com/JasonHorkles/MOSS/wiki/How-to-create-EssentialsX-trade-signs)
 
 eupdate - Explains how to update essx
