@@ -44,7 +44,7 @@ json - Validate JSON
 
 jtags - This
 
-lpb - Provides link to the LuckPerms Bungee wiki explaining that you also need the backend plugins
+lpp - Provides link to the LuckPerms wiki for proxies explaining that you also need the backend plugin
 
 lptut - Advanced LuckPerms tutorial
 
