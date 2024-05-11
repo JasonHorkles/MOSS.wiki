@@ -1,7 +1,3 @@
-## M.O.S.S.
-[**Jason's Utags**](https://github.com/JasonHorkles/MOSS/wiki)
-
-
 ## EssentialsX
 [**Trade Signs (Detailed Wiki)**](https://github.com/JasonHorkles/MOSS/wiki/How-to-create-EssentialsX-trade-signs)
 
